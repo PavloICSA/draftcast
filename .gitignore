@@ -1,0 +1,31 @@
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+*.egg-info/
+dist/
+build/
+
+# GRID-derived artifacts — never commit; the GRID licence prohibits redistribution.
+# extensibility_benchmark.json is produced by scripts/extensibility_benchmark.py from GRID data.
+extensibility_benchmark.json
+
+# GRID data and derived artifacts — never commit; the GRID licence prohibits redistribution.
+# This includes raw feeds, meta CSVs, trained model bundles and any parquet/jsonl exports.
+# The bundle is written to ~/.draftcast on the user's machine, not inside this repo.
+artifacts/
+*.parquet
+*.zst
+*.jsonl
+
+# Sibling directories with raw data (safety net if repo root ever moves up)
+stl-hackathon-2026-grid-starter/
+draft_analysis/
+
+# macOS
+.DS_Store
+
+# IDE
+.idea/
+.vscode/

@@ -1,0 +1,37 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "draftcast"
+version = "0.1.0"
+description = "Live win-probability and Fearless draft assistant for League of Legends coaching staff"
+requires-python = ">=3.10"
+dependencies = [
+    "torch>=2.2",
+    "pandas>=2.0",
+    "pyarrow>=14",
+    "zstandard>=0.22",
+    "scikit-learn>=1.3",
+    "nicegui>=2.0",
+    "pywebview>=5.0",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8", "pytest-asyncio>=0.23"]
+
+[project.scripts]
+draftcast = "draftcast.main:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+draftcast = ["resources/*.json"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
+asyncio_mode = "auto"
+main_file = ""          # NiceGUI user-simulation: pages are registered by the tests themselves
+markers = ["slow: trains small models on the GRID dataset (needs ../stl-hackathon-2026-grid-starter)"]

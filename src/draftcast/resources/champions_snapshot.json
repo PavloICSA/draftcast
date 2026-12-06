@@ -1,0 +1,1520 @@
+{
+"version": "16.23.1",
+"source": "Riot Data Dragon",
+"champions": [
+{
+"name": "Aatrox",
+"key": "Aatrox",
+"title": "the Darkin Blade",
+"tags": [
+"Fighter"
+]
+},
+{
+"name": "Ahri",
+"key": "Ahri",
+"title": "the Nine-Tailed Fox",
+"tags": [
+"Mage",
+"Assassin"
+]
+},
+{
+"name": "Akali",
+"key": "Akali",
+"title": "the Rogue Assassin",
+"tags": [
+"Assassin"
+]
+},
+{
+"name": "Akshan",
+"key": "Akshan",
+"title": "the Rogue Sentinel",
+"tags": [
+"Marksman",
+"Assassin"
+]
+},
+{
+"name": "Alistar",
+"key": "Alistar",
+"title": "the Minotaur",
+"tags": [
+"Tank",
+"Support"
+]
+},
+{
+"name": "Ambessa",
+"key": "Ambessa",
+"title": "Matriarch of War",
+"tags": [
+"Fighter",
+"Assassin"
+]
+},
+{
+"name": "Amumu",
+"key": "Amumu",
+"title": "the Sad Mummy",
+"tags": [
+"Tank",
+"Support"
+]
+},
+{
+"name": "Anivia",
+"key": "Anivia",
+"title": "the Cryophoenix",
+"tags": [
+"Mage"
+]
+},
+{
+"name": "Annie",
+"key": "Annie",
+"title": "the Dark Child",
+"tags": [
+"Mage",
+"Support"
+]
+},
+{
+"name": "Aphelios",
+"key": "Aphelios",
+"title": "the Weapon of the Faithful",
+"tags": [
+"Marksman"
+]
+},
+{
+"name": "Ashe",
+"key": "Ashe",
+"title": "the Frost Archer",
+"tags": [
+"Marksman",
+"Support"
+]
+},
+{
+"name": "Aurelion Sol",
+"key": "AurelionSol",
+"title": "The Star Forger",
+"tags": [
+"Mage"
+]
+},
+{
+"name": "Aurora",
+"key": "Aurora",
+"title": "the Witch Between Worlds",
+"tags": [
+"Mage",
+"Assassin"
+]
+},
+{
+"name": "Azir",
+"key": "Azir",
+"title": "the Emperor of the Sands",
+"tags": [
+"Mage",
+"Marksman"
+]
+},
+{
+"name": "Bard",
+"key": "Bard",
+"title": "the Wandering Caretaker",
+"tags": [
+"Support",
+"Mage"
+]
+},
+{
+"name": "Bel'Veth",
+"key": "Belveth",
+"title": "the Empress of the Void",
+"tags": [
+"Fighter"
+]
+},
+{
+"name": "Blitzcrank",
+"key": "Blitzcrank",
+"title": "the Great Steam Golem",
+"tags": [
+"Tank",
+"Support"
+]
+},
+{
+"name": "Brand",
+"key": "Brand",
+"title": "the Burning Vengeance",
+"tags": [
+"Mage",
+"Support"
+]
+},
+{
+"name": "Braum",
+"key": "Braum",
+"title": "the Heart of the Freljord",
+"tags": [
+"Tank",
+"Support"
+]
+},
+{
+"name": "Briar",
+"key": "Briar",
+"title": "the Restrained Hunger",
+"tags": [
+"Fighter",
+"Assassin"
+]
+},
+{
+"name": "Caitlyn",
+"key": "Caitlyn",
+"title": "the Sheriff of Piltover",
+"tags": [
+"Marksman"
+]
+},
+{
+"name": "Camille",
+"key": "Camille",
+"title": "the Steel Shadow",
+"tags": [
+"Fighter",
+"Assassin"
+]
+},
+{
+"name": "Cassiopeia",
+"key": "Cassiopeia",
+"title": "the Serpent's Embrace",
+"tags": [
+"Mage"
+]
+},
+{
+"name": "Cho'Gath",
+"key": "Chogath",
+"title": "the Terror of the Void",
+"tags": [
+"Tank",
+"Mage"
+]
+},
+{
+"name": "Corki",
+"key": "Corki",
+"title": "the Daring Bombardier",
+"tags": [
+"Marksman",
+"Mage"
+]
+},
+{
+"name": "Darius",
+"key": "Darius",
+"title": "the Hand of Noxus",
+"tags": [
+"Fighter",
+"Tank"
+]
+},
+{
+"name": "Diana",
+"key": "Diana",
+"title": "Scorn of the Moon",
+"tags": [
+"Fighter",
+"Assassin"
+]
+},
+{
+"name": "Dr. Mundo",
+"key": "DrMundo",
+"title": "the Madman of Zaun",
+"tags": [
+"Tank",
+"Fighter"
+]
+},
+{
+"name": "Draven",
+"key": "Draven",
+"title": "the Glorious Executioner",
+"tags": [
+"Marksman"
+]
+},
+{
+"name": "Ekko",
+"key": "Ekko",
+"title": "the Boy Who Shattered Time",
+"tags": [
+"Assassin",
+"Mage"
+]
+},
+{
+"name": "Elise",
+"key": "Elise",
+"title": "the Spider Queen",
+"tags": [
+"Assassin",
+"Mage"
+]
+},
+{
+"name": "Evelynn",
+"key": "Evelynn",
+"title": "Agony's Embrace",
+"tags": [
+"Assassin",
+"Mage"
+]
+},
+{
+"name": "Ezreal",
+"key": "Ezreal",
+"title": "the Prodigal Explorer",
+"tags": [
+"Marksman",
+"Mage"
+]
+},
+{
+"name": "Fiddlesticks",
+"key": "Fiddlesticks",
+"title": "the Ancient Fear",
+"tags": [
+"Mage",
+"Support"
+]
+},
+{
+"name": "Fiora",
+"key": "Fiora",
+"title": "the Grand Duelist",
+"tags": [
+"Fighter",
+"Assassin"
+]
+},
+{
+"name": "Fizz",
+"key": "Fizz",
+"title": "the Tidal Trickster",
+"tags": [
+"Assassin",
+"Fighter"
+]
+},
+{
+"name": "Galio",
+"key": "Galio",
+"title": "the Colossus",
+"tags": [
+"Tank",
+"Mage"
+]
+},
+{
+"name": "Gangplank",
+"key": "Gangplank",
+"title": "the Saltwater Scourge",
+"tags": [
+"Fighter"
+]
+},
+{
+"name": "Garen",
+"key": "Garen",
+"title": "The Might of Demacia",
+"tags": [
+"Fighter",
+"Tank"
+]
+},
+{
+"name": "Gnar",
+"key": "Gnar",
+"title": "the Missing Link",
+"tags": [
+"Fighter",
+"Tank"
+]
+},
+{
+"name": "Gragas",
+"key": "Gragas",
+"title": "the Rabble Rouser",
+"tags": [
+"Fighter",
+"Mage"
+]
+},
+{
+"name": "Graves",
+"key": "Graves",
+"title": "the Outlaw",
+"tags": [
+"Marksman"
+]
+},
+{
+"name": "Gwen",
+"key": "Gwen",
+"title": "The Hallowed Seamstress",
+"tags": [
+"Fighter"
+]
+},
+{
+"name": "Hecarim",
+"key": "Hecarim",
+"title": "the Shadow of War",
+"tags": [
+"Fighter",
+"Tank"
+]
+},
+{
+"name": "Heimerdinger",
+"key": "Heimerdinger",
+"title": "the Revered Inventor",
+"tags": [
+"Mage",
+"Support"
+]
+},
+{
+"name": "Hwei",
+"key": "Hwei",
+"title": "the Visionary",
+"tags": [
+"Mage",
+"Support"
+]
+},
+{
+"name": "Illaoi",
+"key": "Illaoi",
+"title": "the Kraken Priestess",
+"tags": [
+"Fighter",
+"Tank"
+]
+},
+{
+"name": "Irelia",
+"key": "Irelia",
+"title": "the Blade Dancer",
+"tags": [
+"Fighter",
+"Assassin"
+]
+},
+{
+"name": "Ivern",
+"key": "Ivern",
+"title": "the Green Father",
+"tags": [
+"Support",
+"Mage"
+]
+},
+{
+"name": "Janna",
+"key": "Janna",
+"title": "the Storm's Fury",
+"tags": [
+"Support",
+"Mage"
+]
+},
+{
+"name": "Jarvan IV",
+"key": "JarvanIV",
+"title": "the Exemplar of Demacia",
+"tags": [
+"Fighter",
+"Tank"
+]
+},
+{
+"name": "Jax",
+"key": "Jax",
+"title": "Grandmaster at Arms",
+"tags": [
+"Fighter"
+]
+},
+{
+"name": "Jayce",
+"key": "Jayce",
+"title": "the Defender of Tomorrow",
+"tags": [
+"Fighter",
+"Marksman"
+]
+},
+{
+"name": "Jhin",
+"key": "Jhin",
+"title": "the Virtuoso",
+"tags": [
+"Marksman",
+"Mage"
+]
+},
+{
+"name": "Jinx",
+"key": "Jinx",
+"title": "the Loose Cannon",
+"tags": [
+"Marksman"
+]
+},
+{
+"name": "K'Sante",
+"key": "KSante",
+"title": "the Pride of Nazumah",
+"tags": [
+"Tank",
+"Fighter"
+]
+},
+{
+"name": "Kai'Sa",
+"key": "Kaisa",
+"title": "Daughter of the Void",
+"tags": [
+"Marksman",
+"Mage"
+]
+},
+{
+"name": "Kalista",
+"key": "Kalista",
+"title": "the Spear of Vengeance",
+"tags": [
+"Marksman"
+]
+},
+{
+"name": "Karma",
+"key": "Karma",
+"title": "the Enlightened One",
+"tags": [
+"Mage",
+"Support"
+]
+},
+{
+"name": "Karthus",
+"key": "Karthus",
+"title": "the Deathsinger",
+"tags": [
+"Mage"
+]
+},
+{
+"name": "Kassadin",
+"key": "Kassadin",
+"title": "the Void Walker",
+"tags": [
+"Assassin",
+"Mage"
+]
+},
+{
+"name": "Katarina",
+"key": "Katarina",
+"title": "the Sinister Blade",
+"tags": [
+"Assassin",
+"Mage"
+]
+},
+{
+"name": "Kayle",
+"key": "Kayle",
+"title": "the Righteous",
+"tags": [
+"Marksman",
+"Mage"
+]
+},
+{
+"name": "Kayn",
+"key": "Kayn",
+"title": "the Shadow Reaper",
+"tags": [
+"Fighter",
+"Assassin"
+]
+},
+{
+"name": "Kennen",
+"key": "Kennen",
+"title": "the Heart of the Tempest",
+"tags": [
+"Mage"
+]
+},
+{
+"name": "Kha'Zix",
+"key": "Khazix",
+"title": "the Voidreaver",
+"tags": [
+"Assassin"
+]
+},
+{
+"name": "Kindred",
+"key": "Kindred",
+"title": "The Eternal Hunters",
+"tags": [
+"Marksman"
+]
+},
+{
+"name": "Kled",
+"key": "Kled",
+"title": "the Cantankerous Cavalier",
+"tags": [
+"Fighter"
+]
+},
+{
+"name": "Kog'Maw",
+"key": "KogMaw",
+"title": "the Mouth of the Abyss",
+"tags": [
+"Marksman",
+"Mage"
+]
+},
+{
+"name": "LeBlanc",
+"key": "Leblanc",
+"title": "the Deceiver",
+"tags": [
+"Assassin",
+"Mage"
+]
+},
+{
+"name": "Lee Sin",
+"key": "LeeSin",
+"title": "the Blind Monk",
+"tags": [
+"Fighter",
+"Assassin"
+]
+},
+{
+"name": "Leona",
+"key": "Leona",
+"title": "the Radiant Dawn",
+"tags": [
+"Tank",
+"Support"
+]
+},
+{
+"name": "Lillia",
+"key": "Lillia",
+"title": "the Bashful Bloom",
+"tags": [
+"Fighter",
+"Mage"
+]
+},
+{
+"name": "Lissandra",
+"key": "Lissandra",
+"title": "the Ice Witch",
+"tags": [
+"Mage"
+]
+},
+{
+"name": "Locke",
+"key": "Locke",
+"title": "the Ashen Exorcist",
+"tags": [
+"Assassin",
+"Mage"
+]
+},
+{
+"name": "Lucian",
+"key": "Lucian",
+"title": "the Purifier",
+"tags": [
+"Marksman",
+"Assassin"
+]
+},
+{
+"name": "Lulu",
+"key": "Lulu",
+"title": "the Fae Sorceress",
+"tags": [
+"Support",
+"Mage"
+]
+},
+{
+"name": "Lux",
+"key": "Lux",
+"title": "the Lady of Luminosity",
+"tags": [
+"Mage",
+"Support"
+]
+},
+{
+"name": "Malphite",
+"key": "Malphite",
+"title": "Shard of the Monolith",
+"tags": [
+"Tank",
+"Mage"
+]
+},
+{
+"name": "Malzahar",
+"key": "Malzahar",
+"title": "the Prophet of the Void",
+"tags": [
+"Mage"
+]
+},
+{
+"name": "Maokai",
+"key": "Maokai",
+"title": "the Twisted Treant",
+"tags": [
+"Tank",
+"Support"
+]
+},
+{
+"name": "Master Yi",
+"key": "MasterYi",
+"title": "the Wuju Bladesman",
+"tags": [
+"Fighter",
+"Assassin"
+]
+},
+{
+"name": "Mel",
+"key": "Mel",
+"title": "the Soul's Reflection",
+"tags": [
+"Mage",
+"Support"
+]
+},
+{
+"name": "Milio",
+"key": "Milio",
+"title": "The Gentle Flame",
+"tags": [
+"Support",
+"Mage"
+]
+},
+{
+"name": "Miss Fortune",
+"key": "MissFortune",
+"title": "the Bounty Hunter",
+"tags": [
+"Marksman",
+"Mage"
+]
+},
+{
+"name": "Mordekaiser",
+"key": "Mordekaiser",
+"title": "the Iron Revenant",
+"tags": [
+"Fighter",
+"Mage"
+]
+},
+{
+"name": "Morgana",
+"key": "Morgana",
+"title": "the Fallen",
+"tags": [
+"Support",
+"Mage"
+]
+},
+{
+"name": "Naafiri",
+"key": "Naafiri",
+"title": "the Hound of a Hundred Bites",
+"tags": [
+"Assassin",
+"Fighter"
+]
+},
+{
+"name": "Nami",
+"key": "Nami",
+"title": "the Tidecaller",
+"tags": [
+"Support",
+"Mage"
+]
+},
+{
+"name": "Nasus",
+"key": "Nasus",
+"title": "the Curator of the Sands",
+"tags": [
+"Fighter",
+"Tank"
+]
+},
+{
+"name": "Nautilus",
+"key": "Nautilus",
+"title": "the Titan of the Depths",
+"tags": [
+"Tank",
+"Support"
+]
+},
+{
+"name": "Neeko",
+"key": "Neeko",
+"title": "the Curious Chameleon",
+"tags": [
+"Mage",
+"Support"
+]
+},
+{
+"name": "Nidalee",
+"key": "Nidalee",
+"title": "the Bestial Huntress",
+"tags": [
+"Assassin",
+"Mage"
+]
+},
+{
+"name": "Nilah",
+"key": "Nilah",
+"title": "the Joy Unbound",
+"tags": [
+"Fighter",
+"Assassin"
+]
+},
+{
+"name": "Nocturne",
+"key": "Nocturne",
+"title": "the Eternal Nightmare",
+"tags": [
+"Fighter",
+"Assassin"
+]
+},
+{
+"name": "Nunu & Willump",
+"key": "Nunu",
+"title": "the Boy and His Yeti",
+"tags": [
+"Tank",
+"Mage"
+]
+},
+{
+"name": "Olaf",
+"key": "Olaf",
+"title": "the Berserker",
+"tags": [
+"Fighter",
+"Tank"
+]
+},
+{
+"name": "Orianna",
+"key": "Orianna",
+"title": "the Lady of Clockwork",
+"tags": [
+"Mage",
+"Support"
+]
+},
+{
+"name": "Ornn",
+"key": "Ornn",
+"title": "The Fire below the Mountain",
+"tags": [
+"Tank"
+]
+},
+{
+"name": "Pantheon",
+"key": "Pantheon",
+"title": "the Unbreakable Spear",
+"tags": [
+"Fighter",
+"Assassin"
+]
+},
+{
+"name": "Poppy",
+"key": "Poppy",
+"title": "Keeper of the Hammer",
+"tags": [
+"Tank",
+"Fighter"
+]
+},
+{
+"name": "Pyke",
+"key": "Pyke",
+"title": "the Bloodharbor Ripper",
+"tags": [
+"Support",
+"Assassin"
+]
+},
+{
+"name": "Qiyana",
+"key": "Qiyana",
+"title": "Empress of the Elements",
+"tags": [
+"Assassin"
+]
+},
+{
+"name": "Quinn",
+"key": "Quinn",
+"title": "Demacia's Wings",
+"tags": [
+"Marksman",
+"Assassin"
+]
+},
+{
+"name": "Rakan",
+"key": "Rakan",
+"title": "The Charmer",
+"tags": [
+"Support"
+]
+},
+{
+"name": "Rammus",
+"key": "Rammus",
+"title": "the Armordillo",
+"tags": [
+"Tank"
+]
+},
+{
+"name": "Rek'Sai",
+"key": "RekSai",
+"title": "the Void Burrower",
+"tags": [
+"Fighter",
+"Tank"
+]
+},
+{
+"name": "Rell",
+"key": "Rell",
+"title": "the Iron Maiden",
+"tags": [
+"Tank",
+"Support"
+]
+},
+{
+"name": "Renata Glasc",
+"key": "Renata",
+"title": "the Chem-Baroness",
+"tags": [
+"Support",
+"Mage"
+]
+},
+{
+"name": "Renekton",
+"key": "Renekton",
+"title": "the Butcher of the Sands",
+"tags": [
+"Fighter",
+"Tank"
+]
+},
+{
+"name": "Rengar",
+"key": "Rengar",
+"title": "the Pridestalker",
+"tags": [
+"Assassin",
+"Fighter"
+]
+},
+{
+"name": "Riven",
+"key": "Riven",
+"title": "the Exile",
+"tags": [
+"Fighter",
+"Assassin"
+]
+},
+{
+"name": "Rumble",
+"key": "Rumble",
+"title": "the Mechanized Menace",
+"tags": [
+"Fighter",
+"Mage"
+]
+},
+{
+"name": "Ryze",
+"key": "Ryze",
+"title": "the Rune Mage",
+"tags": [
+"Mage"
+]
+},
+{
+"name": "Samira",
+"key": "Samira",
+"title": "the Desert Rose",
+"tags": [
+"Marksman",
+"Assassin"
+]
+},
+{
+"name": "Sejuani",
+"key": "Sejuani",
+"title": "Fury of the North",
+"tags": [
+"Tank"
+]
+},
+{
+"name": "Senna",
+"key": "Senna",
+"title": "the Redeemer",
+"tags": [
+"Support",
+"Marksman"
+]
+},
+{
+"name": "Seraphine",
+"key": "Seraphine",
+"title": "the Starry-Eyed Songstress",
+"tags": [
+"Support",
+"Mage"
+]
+},
+{
+"name": "Sett",
+"key": "Sett",
+"title": "the Boss",
+"tags": [
+"Fighter",
+"Tank"
+]
+},
+{
+"name": "Shaco",
+"key": "Shaco",
+"title": "the Demon Jester",
+"tags": [
+"Assassin"
+]
+},
+{
+"name": "Shen",
+"key": "Shen",
+"title": "the Eye of Twilight",
+"tags": [
+"Tank"
+]
+},
+{
+"name": "Shyvana",
+"key": "Shyvana",
+"title": "the Half-Dragon",
+"tags": [
+"Fighter",
+"Tank"
+]
+},
+{
+"name": "Singed",
+"key": "Singed",
+"title": "the Mad Chemist",
+"tags": [
+"Tank",
+"Mage"
+]
+},
+{
+"name": "Sion",
+"key": "Sion",
+"title": "The Undead Juggernaut",
+"tags": [
+"Tank",
+"Fighter"
+]
+},
+{
+"name": "Sivir",
+"key": "Sivir",
+"title": "the Battle Mistress",
+"tags": [
+"Marksman"
+]
+},
+{
+"name": "Skarner",
+"key": "Skarner",
+"title": "the Primordial Sovereign",
+"tags": [
+"Tank",
+"Fighter"
+]
+},
+{
+"name": "Smolder",
+"key": "Smolder",
+"title": "the Fiery Fledgling",
+"tags": [
+"Marksman",
+"Mage"
+]
+},
+{
+"name": "Sona",
+"key": "Sona",
+"title": "Maven of the Strings",
+"tags": [
+"Support",
+"Mage"
+]
+},
+{
+"name": "Soraka",
+"key": "Soraka",
+"title": "the Starchild",
+"tags": [
+"Support",
+"Mage"
+]
+},
+{
+"name": "Swain",
+"key": "Swain",
+"title": "the Noxian Grand General",
+"tags": [
+"Mage",
+"Support"
+]
+},
+{
+"name": "Sylas",
+"key": "Sylas",
+"title": "the Unshackled",
+"tags": [
+"Mage",
+"Assassin"
+]
+},
+{
+"name": "Syndra",
+"key": "Syndra",
+"title": "the Dark Sovereign",
+"tags": [
+"Mage"
+]
+},
+{
+"name": "Tahm Kench",
+"key": "TahmKench",
+"title": "The River King",
+"tags": [
+"Tank",
+"Support"
+]
+},
+{
+"name": "Taliyah",
+"key": "Taliyah",
+"title": "the Stoneweaver",
+"tags": [
+"Mage",
+"Support"
+]
+},
+{
+"name": "Talon",
+"key": "Talon",
+"title": "the Blade's Shadow",
+"tags": [
+"Assassin"
+]
+},
+{
+"name": "Taric",
+"key": "Taric",
+"title": "the Shield of Valoran",
+"tags": [
+"Support",
+"Tank"
+]
+},
+{
+"name": "Teemo",
+"key": "Teemo",
+"title": "the Swift Scout",
+"tags": [
+"Marksman",
+"Mage"
+]
+},
+{
+"name": "Thresh",
+"key": "Thresh",
+"title": "the Chain Warden",
+"tags": [
+"Support",
+"Tank"
+]
+},
+{
+"name": "Tristana",
+"key": "Tristana",
+"title": "the Yordle Gunner",
+"tags": [
+"Marksman",
+"Assassin"
+]
+},
+{
+"name": "Trundle",
+"key": "Trundle",
+"title": "the Troll King",
+"tags": [
+"Fighter",
+"Tank"
+]
+},
+{
+"name": "Tryndamere",
+"key": "Tryndamere",
+"title": "the Barbarian King",
+"tags": [
+"Fighter",
+"Assassin"
+]
+},
+{
+"name": "Twisted Fate",
+"key": "TwistedFate",
+"title": "the Card Master",
+"tags": [
+"Mage",
+"Marksman"
+]
+},
+{
+"name": "Twitch",
+"key": "Twitch",
+"title": "the Plague Rat",
+"tags": [
+"Marksman",
+"Assassin"
+]
+},
+{
+"name": "Udyr",
+"key": "Udyr",
+"title": "the Spirit Walker",
+"tags": [
+"Fighter",
+"Tank"
+]
+},
+{
+"name": "Urgot",
+"key": "Urgot",
+"title": "the Dreadnought",
+"tags": [
+"Fighter",
+"Tank"
+]
+},
+{
+"name": "Varus",
+"key": "Varus",
+"title": "the Arrow of Retribution",
+"tags": [
+"Marksman",
+"Mage"
+]
+},
+{
+"name": "Vayne",
+"key": "Vayne",
+"title": "the Night Hunter",
+"tags": [
+"Marksman",
+"Assassin"
+]
+},
+{
+"name": "Veigar",
+"key": "Veigar",
+"title": "the Tiny Master of Evil",
+"tags": [
+"Mage"
+]
+},
+{
+"name": "Vel'Koz",
+"key": "Velkoz",
+"title": "the Eye of the Void",
+"tags": [
+"Mage",
+"Support"
+]
+},
+{
+"name": "Vex",
+"key": "Vex",
+"title": "the Gloomist",
+"tags": [
+"Mage"
+]
+},
+{
+"name": "Vi",
+"key": "Vi",
+"title": "the Piltover Enforcer",
+"tags": [
+"Fighter",
+"Assassin"
+]
+},
+{
+"name": "Viego",
+"key": "Viego",
+"title": "The Ruined King",
+"tags": [
+"Fighter",
+"Assassin"
+]
+},
+{
+"name": "Viktor",
+"key": "Viktor",
+"title": "the Herald of the Arcane",
+"tags": [
+"Mage"
+]
+},
+{
+"name": "Vladimir",
+"key": "Vladimir",
+"title": "the Crimson Reaper",
+"tags": [
+"Mage",
+"Fighter"
+]
+},
+{
+"name": "Volibear",
+"key": "Volibear",
+"title": "the Relentless Storm",
+"tags": [
+"Fighter",
+"Tank"
+]
+},
+{
+"name": "Warwick",
+"key": "Warwick",
+"title": "the Uncaged Wrath of Zaun",
+"tags": [
+"Fighter",
+"Tank"
+]
+},
+{
+"name": "Wukong",
+"key": "MonkeyKing",
+"title": "the Monkey King",
+"tags": [
+"Fighter",
+"Tank"
+]
+},
+{
+"name": "Xayah",
+"key": "Xayah",
+"title": "the Rebel",
+"tags": [
+"Marksman"
+]
+},
+{
+"name": "Xerath",
+"key": "Xerath",
+"title": "the Magus Ascendant",
+"tags": [
+"Mage",
+"Support"
+]
+},
+{
+"name": "Xin Zhao",
+"key": "XinZhao",
+"title": "the Seneschal of Demacia",
+"tags": [
+"Fighter",
+"Tank"
+]
+},
+{
+"name": "Yasuo",
+"key": "Yasuo",
+"title": "the Unforgiven",
+"tags": [
+"Fighter",
+"Assassin"
+]
+},
+{
+"name": "Yone",
+"key": "Yone",
+"title": "the Unforgotten",
+"tags": [
+"Fighter",
+"Assassin"
+]
+},
+{
+"name": "Yorick",
+"key": "Yorick",
+"title": "Shepherd of Souls",
+"tags": [
+"Fighter",
+"Tank"
+]
+},
+{
+"name": "Yunara",
+"key": "Yunara",
+"title": "the Unbroken Faith",
+"tags": [
+"Marksman"
+]
+},
+{
+"name": "Yuumi",
+"key": "Yuumi",
+"title": "the Magical Cat",
+"tags": [
+"Support",
+"Mage"
+]
+},
+{
+"name": "Zaahen",
+"key": "Zaahen",
+"title": "The Unsundered",
+"tags": [
+"Fighter"
+]
+},
+{
+"name": "Zac",
+"key": "Zac",
+"title": "the Secret Weapon",
+"tags": [
+"Tank",
+"Fighter"
+]
+},
+{
+"name": "Zed",
+"key": "Zed",
+"title": "the Master of Shadows",
+"tags": [
+"Assassin"
+]
+},
+{
+"name": "Zeri",
+"key": "Zeri",
+"title": "The Spark of Zaun",
+"tags": [
+"Marksman"
+]
+},
+{
+"name": "Ziggs",
+"key": "Ziggs",
+"title": "the Hexplosives Expert",
+"tags": [
+"Mage"
+]
+},
+{
+"name": "Zilean",
+"key": "Zilean",
+"title": "the Chronokeeper",
+"tags": [
+"Support",
+"Mage"
+]
+},
+{
+"name": "Zoe",
+"key": "Zoe",
+"title": "the Aspect of Twilight",
+"tags": [
+"Mage"
+]
+},
+{
+"name": "Zyra",
+"key": "Zyra",
+"title": "Rise of the Thorns",
+"tags": [
+"Mage",
+"Support"
+]
+}
+]
+}
