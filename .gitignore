@@ -23,6 +23,10 @@ artifacts/
 stl-hackathon-2026-grid-starter/
 draft_analysis/
 
+# Trained model bundle — never commit; copy manually before packaging
+src/draftcast/resources/bundle/*
+!src/draftcast/resources/bundle/.gitkeep
+
 # macOS
 .DS_Store
 
