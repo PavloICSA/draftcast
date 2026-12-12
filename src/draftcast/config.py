@@ -18,7 +18,8 @@ def _default_bundle_dir() -> Path:
     # Development: resolve relative to this file
     return Path(__file__).parent / "resources" / "bundle"
 
-DEFAULT_BUNDLE_DIR = Path(os.environ.get("DRAFTCAST_BUNDLE", "")) or _default_bundle_dir()
+_env_bundle = os.environ.get("DRAFTCAST_BUNDLE", "")
+DEFAULT_BUNDLE_DIR = Path(_env_bundle) if _env_bundle else _default_bundle_dir()
 LOG_FILE = APP_HOME / "draftcast.log"
 
 # Shown on the welcome screen, About and Contact pages. Edit the contact details for your team.
