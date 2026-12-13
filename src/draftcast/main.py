@@ -7,6 +7,7 @@
 from __future__ import annotations
 
 import argparse
+import multiprocessing
 import sys
 from pathlib import Path
 
@@ -16,6 +17,7 @@ MAINTENANCE = {"build", "ingest", "retrain", "status", "report"}
 
 
 def main(argv: list[str] | None = None) -> int:
+    multiprocessing.freeze_support()  # required for PyInstaller on macOS
     argv = list(sys.argv[1:] if argv is None else argv)
     if any(a in MAINTENANCE for a in argv) or "-h" in argv or "--help" in argv:
         from draftcast.cli import main as cli_main
