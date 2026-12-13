@@ -79,7 +79,7 @@ in `~/.draftcast/cache/`.
 
 A pre-built macOS installer is available for coaches and end-users who do not want to run Python.
 
-**[Download Draftcast.dmg](https://github.com/PavloICSA/draftcast/releases)** *(or use the Google Drive link provided in the submission)*
+**[Download Draftcast.dmg](https://github.com/PavloICSA/draftcast/releases)** 
 
 Open the DMG, drag **Draftcast** to your Applications folder, and launch it. The app is fully self-contained — the trained model bundle is embedded inside it. No Python, no terminal, no setup step.
 
